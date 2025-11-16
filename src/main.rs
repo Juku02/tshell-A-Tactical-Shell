@@ -2,6 +2,7 @@ mod log;
 mod command;
 mod shell;
 mod environment;
+mod modules;
 
 use log::Logger;
 use shell::Shell;

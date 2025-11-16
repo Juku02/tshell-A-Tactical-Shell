@@ -1,13 +1,15 @@
 use crate::log::{LogLevel, Logger};
 use std::process::Command as ProcessCommand;
-pub struct Command{
+
+
+pub struct ExecuteCommand {
     pub name: String,
     pub logger: Logger,
 }
 
-impl Command {
-    pub fn new(name: String, logger: Logger) -> Command {
-        Command {
+impl ExecuteCommand {
+    pub fn new(name: String, logger: Logger) -> ExecuteCommand {
+        ExecuteCommand {
             name: name,
             logger: logger,
         }

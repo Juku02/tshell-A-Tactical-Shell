@@ -13,18 +13,9 @@ impl Environment {
         }
     }
 
-    pub fn get(&self, basic_sys: &str, input: &str) -> (String, Vec<String>) {
+    pub fn get(&self, input: &str) -> (String, Vec<String>) {
         let re_unix = Regex::new(r"\$(\w+)").unwrap(); // Unix-style: $VARIABLE
-        let re_windows = Regex::new(r"%(\w+)%").unwrap();
-        let input_with_env = if basic_sys == "windows" {
-            re_windows.replace_all(&input, |caps: &regex::Captures| {
-                let var_name = &caps[1];
-                self.env
-                    .get(var_name)
-                    .cloned()
-                    .unwrap_or_else(|| "".to_string())
-            })
-        } else {
+        let input_with_env = {
             re_unix.replace_all(&input, |caps: &regex::Captures| {
                 let var_name = &caps[1];
                 self.env
@@ -34,27 +25,11 @@ impl Environment {
             })
         };
         let parts: Vec<&str> = input_with_env.split_whitespace().collect();
-        let command_name = parts[0].to_string(); // Convert command name to String
-        let args: Vec<String> = if basic_sys == "windows" {
+        let command_name = parts[0].to_string(); 
+        let args: Vec<String> = {
             parts[1..]
                 .iter()
                 .map(|arg| {
-                    // Replace environment variables in arguments only
-                    re_windows.replace_all(arg, |caps: &regex::Captures| {
-                        let var_name = &caps[1];
-                        self.env
-                            .get(var_name)
-                            .cloned()
-                            .unwrap_or_else(|| "".to_string())
-                    })
-                    .to_string()
-                })
-                .collect()
-        } else {
-            parts[1..]
-                .iter()
-                .map(|arg| {
-                    // Replace environment variables in arguments only
                     re_unix.replace_all(arg, |caps: &regex::Captures| {
                         let var_name = &caps[1];
                         self.env

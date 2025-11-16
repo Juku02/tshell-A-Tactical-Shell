@@ -9,6 +9,7 @@ pub enum LogLevel {
     Info,
     Warn,
     Error,
+    Degub,
 }
 
 impl fmt::Display for LogLevel {
@@ -17,6 +18,7 @@ impl fmt::Display for LogLevel {
             LogLevel::Info => write!(f, "Info"),
             LogLevel::Warn => write!(f, "Warn"),
             LogLevel::Error => write!(f, "Error"),
+            LogLevel::Debug => write!(f, "Debug"),
         }
     }
 }

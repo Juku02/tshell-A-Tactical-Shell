@@ -1,0 +1,142 @@
+[Info] test: test
+[Warn] test: test
+[Error] test: test
+[Info] echo Dupa: Dupa
+[Warn] test: test
+[Error] test: test
+[Error] echo: Failed to execute command 'echo': program not found
+[Error] Write-Host: Failed to execute command 'Write-Host': program not found
+[Error] Write-Host: Failed to execute command 'Write-Host': program not found
+[Error] echo : Failed to execute command 'echo ': program not found
+[Error] echo: Failed to execute command 'echo': program not found
+[Error] echo: Failed to execute command 'echo': program not found
+[Error] echo: Failed to execute command 'echo': program not found
+[Error] echo: Failed to execute command 'echo': program not found
+[Error] echo: Failed to execute command 'echo': program not found
+[Error] echo: Failed to execute command 'echo': program not found
+[Info] echo: Hello World!
+[Info] echo: Hello World!
+[Info] echo: Hello World!
+[Info] echo: \"dupa\"
+[Warn] dupa: 'dupa' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] echo: dupa[Info] echo: dupa
+[Info] echo: dupa
+[Info] echo: dupa
+[Info] echo: ECHO is on.
+[Warn] asd: 'asd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] : '' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] asd: 'asd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] ksd: 'ksd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] : '' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] asd: 'asd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] asd: 'asd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] dd: 'dd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] eexx: 'eexx' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] eexxiitt: 'eexxiitt' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] sad: 'sad' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] asd: 'asd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] c: 'c' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] c: 'c' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] d: 'd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] d: 'd' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] rn: 'rn' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] run: 'run' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] echo: \"Dupa\"
+[Info] echo: Dupa
+[Info] echo: \"Dupa\"
+[Info] echo: Dupa
+[Warn] exi: 'exi' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] exi: 'exi' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] : '' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] echo: $PATH
+[Info] echo: PATH
+[Info] echo: $PATH
+[Info] echo: $PATH
+[Info] echo: $env
+[Info] echo: $PATH
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: $NU_LIB_DIRS
+[Info] echo: $NU_LIB_DIRS
+[Info] echo: ECHO is on.
+[Info] echo: PUBLIC
+[Info] echo: PUBLIC
+[Info] echo: $PUBLIC
+[Info] echo: C:\Users\Public
+[Info] echo: %PWD
+[Info] echo: ECHO is on.
+[Info] echo: C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug\deps;C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug;C:\Users\julka\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\Java\jdk1.8.0_181\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files (x86)\GtkSharp\2.12\bin;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\julka\.cargo\bin;C:\Users\julka\AppData\Local\Microsoft\WindowsApps;;C:\Users\julka\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2024.3\bin;;C:\Program Files\JetBrains\PyCharm 2024.1\bin;;C:\Program Files\JetBrains\CLion 2024.1\bin;;C:\Users\julka\AppData\Local\Muse Hub\lib;C:\Users\julka\AppData\Local\Programs\nu\bin\;c:\Users\julka\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand
+[Warn] C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug\deps;C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug;C:\Users\julka\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program: 'C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug\deps' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] echo: C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug\deps;C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug;C:\Users\julka\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\Java\jdk1.8.0_181\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files (x86)\GtkSharp\2.12\bin;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\julka\.cargo\bin;C:\Users\julka\AppData\Local\Microsoft\WindowsApps;;C:\Users\julka\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2024.3\bin;;C:\Program Files\JetBrains\PyCharm 2024.1\bin;;C:\Program Files\JetBrains\CLion 2024.1\bin;;C:\Users\julka\AppData\Local\Muse Hub\lib;C:\Users\julka\AppData\Local\Programs\nu\bin\;c:\Users\julka\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand
+[Info] echo: C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug\deps;C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug;C:\Users\julka\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\Java\jdk1.8.0_181\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files (x86)\GtkSharp\2.12\bin;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\julka\.cargo\bin;C:\Users\julka\AppData\Local\Microsoft\WindowsApps;;C:\Users\julka\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2024.3\bin;;C:\Program Files\JetBrains\PyCharm 2024.1\bin;;C:\Program Files\JetBrains\CLion 2024.1\bin;;C:\Users\julka\AppData\Local\Muse Hub\lib;C:\Users\julka\AppData\Local\Programs\nu\bin\;c:\Users\julka\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand
+[Warn] cow: 'cow' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] cowsay: 'cowsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] cowsay: sh: 1: cowsay: not found
+[Warn] EXIT: sh: 1: EXIT: not found
+[Warn] exi: sh: 1: exi: not found
+[Info] TechSay: Dupa[Warn] techsay: Dupa: 1: techsay: not found
+[Info] TechSay: "Techniclly[Warn] techsay: "Techniclly: 1: techsay: not found
+[Info] TechSay: "Techniclly that's illegal"[Warn] techsay: "Techniclly: 1: techsay: not found
+[Info] TechSay: "Techniclly that's illegal"[Warn] techsay: "Techniclly: 1: techsay: not found
+[Info] TechSay: Technically that's illegal[Warn] techsay: Technically: 1: techsay: not found
+[Warn] techsays: 'techsays' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] TechSay: 'TechSay' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] TechSay: [Warn] techsay: 'techsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] TechSay: Hello there[Warn] techsay: 'techsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] TechSay: Hello there[Warn] techsay: 'techsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] TechSay: hello[Warn] techsay: 'techsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] TechSay: hello[Warn] techsay: 'techsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] techsays: 'techsays' is not recognized as an internal or external command,
+operable program or batch file.
+[Warn] techsays: 'techsays' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] techsay: hello there[Warn] techsay: 'techsay' is not recognized as an internal or external command,
+operable program or batch file.
+[Info] echo: ECHO is on.
+[Info] echo: ECHO is on.
+[Info] echo: dupa
+[Info] echo: ECHO is on.
+[Info] echo: %PATH
+[Info] echo: C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug\deps;C:\Users\julka\Desktop\Project\Rust\tshell-A-Tactical-Shell\target\debug;C:\Users\julka\.rustup\toolchains\stable-x86_64-pc-windows-gnu\lib\rustlib\x86_64-pc-windows-gnu\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\Java\jdk1.8.0_181\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files (x86)\GtkSharp\2.12\bin;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Docker\Docker\resources\bin;;C:\ProgramData\chocolatey\bin;C:\Users\julka\.cargo\bin;C:\Users\julka\AppData\Local\Microsoft\WindowsApps;;C:\Users\julka\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2024.3\bin;;C:\Program Files\JetBrains\PyCharm 2024.1\bin;;C:\Program Files\JetBrains\CLion 2024.1\bin;;C:\Users\julka\AppData\Local\Muse Hub\lib;C:\Users\julka\AppData\Local\Programs\nu\bin\;c:\Users\julka\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\julka\.rustup\toolchains\stable-x86_64-pc-windows-gnu\bin
